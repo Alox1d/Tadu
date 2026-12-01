@@ -35,6 +35,10 @@ this project intends to follow [Semantic Versioning](https://semver.org/).
 - Removed unused dependencies (Accompanist system UI controller, WorkManager, Firebase
   Analytics) and their dead imports.
 
+### Fixed
+
+- Display task deadlines saved in the device's locale and keep unrecognized saved deadlines visible without crashing.
+
 ## [2.0.0]
 
 ### Added
